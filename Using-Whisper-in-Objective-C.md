@@ -1,6 +1,5 @@
 **Whisper** does not support Objective-C out of the box, but it can be used if you add an Objective-C bridge for it.
 
-Thanks [@bcbroom](https://github.com/bcbroom) coming up with this [solution](https://github.com/hyperoslo/Whisper/issues/28#issuecomment-169143886).
 ```swift
 // WhisperBridge.swift
 import Foundation
@@ -18,3 +17,5 @@ import Whisper
   }
 }
 ```
+
+Thanks [@bcbroom](https://github.com/bcbroom) coming up with this [solution](https://github.com/hyperoslo/Whisper/issues/28#issuecomment-169143886).
